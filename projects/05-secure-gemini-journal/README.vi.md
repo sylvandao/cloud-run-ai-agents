@@ -1,11 +1,11 @@
 # 05 · Nhật ký Gemini cá nhân bảo mật: Custom Instructions trên AI Studio + Firebase + Cloud Run
 
-[English](README.md) · **Tiếng Việt** · [Thử trình mô phỏng Firestore rules](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi#p5)
+[English](README.md) · **Tiếng Việt** · [Thử trình mô phỏng Firestore rules](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi#p5)
 
 **Mã nguồn đầy đủ:** [sylvandao/gemini-reflections-journal](https://github.com/sylvandao/gemini-reflections-journal) (ứng dụng Next.js, *BetterHuman*)
 
-Đây là thử thách Cloud Run Build & Deploy. Trước khi sinh dòng code đầu tiên, tôi cấu hình **Google AI Studio** để nó *suy nghĩ như một kỹ sư bảo mật*.
-Sau đó tôi dùng nó để xây dựng và phát triển một ứng dụng nhật ký AI có xác thực người dùng.
+Đây là thử thách Cloud Run Build & Deploy. Trước khi sinh dòng code đầu tiên, **Google AI Studio** được cấu hình để nó *suy nghĩ như một kỹ sư bảo mật*.
+Sau đó nó được dùng để xây dựng và phát triển một ứng dụng nhật ký AI có xác thực người dùng.
 
 ## Sản phẩm bàn giao
 
@@ -15,7 +15,7 @@ Sau đó tôi dùng nó để xây dựng và phát triển một ứng dụng n
 | 2 | Personal Gemini Journal: đăng nhập Google, hội thoại nhiều lượt với Gemini, Firestore cô lập theo chủ sở hữu, Secret Manager | [repo ứng dụng](https://github.com/sylvandao/gemini-reflections-journal) |
 | 3 | Tính năng nâng cao ngoài yêu cầu (bên dưới) | [repo ứng dụng](https://github.com/sylvandao/gemini-reflections-journal) |
 
-## Giai đoạn 3: các tính năng tôi phát triển thêm
+## Giai đoạn 3: các tính năng phát triển thêm
 
 - **Nhiều nhà cung cấp AI, người dùng tự mang key (BYOK):** Gemini (khuyến nghị), OpenAI, Anthropic, OpenRouter. Key **chỉ nằm trong bộ nhớ của tab**, không lưu vào cookie, storage, Firestore hay log.
 - **Live Voice:** một nút trò chuyện giọng nói hợp nhất, cùng chức năng đọc chính tả riêng.

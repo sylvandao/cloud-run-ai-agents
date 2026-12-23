@@ -1,6 +1,6 @@
 # AI Agents on Google Cloud: 5 production-minded projects
 
-**English** · [Tiếng Việt](README.vi.md) · **[▶ Live interactive showcase](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/)**
+**English** · [Tiếng Việt](README.vi.md) · **[▶ Live interactive showcase](https://sylvandao.github.io/cloud-run-ai-agents/)**
 
 [![CI](https://github.com/sylvandao/cloud-run-ai-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/sylvandao/cloud-run-ai-agents/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
@@ -8,18 +8,18 @@
 ![Gemini](https://img.shields.io/badge/Gemini-API-8E75B2?logo=googlegemini&logoColor=white)
 ![Cloud Run](https://img.shields.io/badge/Cloud%20Run-ready-4285F4?logo=googlecloud&logoColor=white)
 
-I built these projects while working through Google's **Gen AI Academy (APAC)** codelabs on Cloud Run.
+These projects were built while working through Google's **Gen AI Academy (APAC)** codelabs on Cloud Run.
 Each one goes beyond the tutorial in the same ways an engineering team would expect:
 
 - **Security first.** Least-privilege tools and service accounts, human approval enforced in code, prompt-injection and XSS defences, no public endpoints that bill your project.
 - **Deterministic tests.** 33 offline tests run in CI with **no API keys**. Scripted fake models drive the real ADK `Runner`.
 - **Explainable.** Every project has an interactive demo on GitHub Pages (free hosting). The demos run in your browser on real data, and the browser logic is checked against the Python on every push.
 
-[![Showcase preview](docs/assets/img/cards/showcase.jpg)](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/)
+[![Showcase preview](docs/assets/img/cards/showcase.jpg)](https://sylvandao.github.io/cloud-run-ai-agents/)
 
 ## Projects
 
-| # | Project | What it shows | What I added beyond the codelab |
+| # | Project | What it shows | Added beyond the codelab |
 |---|---|---|---|
 | 01 | [**Engineering AI agents with ADK**](projects/01-adk-agent-engineering) | Tool calling (Google Search), Pydantic structured output, critic → reviser multi-agent pipeline | Strict `extra="forbid"` contract; fake-LLM tests prove state flows between agents |
 | 02 | [**RAG AI barista**](projects/02-rag-barista) | Retrieval-augmented agent in Streamlit on Cloud Run; optional Firestore Vector Search | Allergen filtering moved **from prompt to code**; codelab checks turned into tests |
@@ -29,12 +29,12 @@ Each one goes beyond the tutorial in the same ways an engineering team would exp
 
 <table>
 <tr>
-<td width="50%"><a href="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p2"><img src="docs/assets/img/cards/rag.jpg" alt="RAG retrieval demo"></a><br><sub><b>02</b> · Retrieval and allergen filtering, live in the browser</sub></td>
-<td width="50%"><a href="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p3"><img src="docs/assets/img/cards/bigquery-mcp.jpg" alt="BigQuery MCP agent plan and station map"></a><br><sub><b>03</b> · Agent tool plan, reference SQL, 2,521 real Citi Bike stations</sub></td>
+<td width="50%"><a href="https://sylvandao.github.io/cloud-run-ai-agents/#p2"><img src="docs/assets/img/cards/rag.jpg" alt="RAG retrieval demo"></a><br><sub><b>02</b> · Retrieval and allergen filtering, live in the browser</sub></td>
+<td width="50%"><a href="https://sylvandao.github.io/cloud-run-ai-agents/#p3"><img src="docs/assets/img/cards/bigquery-mcp.jpg" alt="BigQuery MCP agent plan and station map"></a><br><sub><b>03</b> · Agent tool plan, reference SQL, 2,521 real Citi Bike stations</sub></td>
 </tr>
 <tr>
-<td><a href="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p4"><img src="docs/assets/img/cards/ops-hitl.jpg" alt="POS dashboard and playbook findings"></a><br><sub><b>04</b> · POS analytics, playbook findings, approval gate</sub></td>
-<td><a href="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p5"><img src="docs/assets/img/cards/secure-journal.jpg" alt="Firestore rules simulator"></a><br><sub><b>05</b> · Firestore rules simulator and threat model</sub></td>
+<td><a href="https://sylvandao.github.io/cloud-run-ai-agents/#p4"><img src="docs/assets/img/cards/ops-hitl.jpg" alt="POS dashboard and playbook findings"></a><br><sub><b>04</b> · POS analytics, playbook findings, approval gate</sub></td>
+<td><a href="https://sylvandao.github.io/cloud-run-ai-agents/#p5"><img src="docs/assets/img/cards/secure-journal.jpg" alt="Firestore rules simulator"></a><br><sub><b>05</b> · Firestore rules simulator and threat model</sub></td>
 </tr>
 </table>
 
@@ -89,7 +89,7 @@ tests/parity/                 proves the browser demos match the Python tools
 ## Credits
 
 Based on Google Codelabs by Smitha Kolan, Balaji Subramaniam, Aron Eidelman and the Google Cloud DevRel team.
-I extended the code, the tests, the security hardening and the showcase site.
+The extended code, the tests, the security hardening and the showcase site go beyond the codelabs.
 Citi Bike station data © Lyft Bikes and Scooters, LLC, used under the [Citi Bike Data License Agreement](https://citibikenyc.com/data-sharing-policy).
 
 **Tung (Sylvan) Dao** · [sylvandao.github.io](https://sylvandao.github.io/) · [LinkedIn](https://www.linkedin.com/in/sylvandao/)

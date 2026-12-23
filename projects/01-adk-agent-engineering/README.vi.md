@@ -1,8 +1,8 @@
 # 01 · Kỹ thuật xây dựng AI Agent với Google ADK
 
-[English](README.md) · **Tiếng Việt** · [Xem trực quan](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi#p1)
+[English](README.md) · **Tiếng Việt** · [Xem trực quan](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi#p1)
 
-Bối cảnh lab: tôi là kỹ sư agent tại *Cymbal Travel* và cần sửa ba agent mẫu đang lỗi.
+Bối cảnh lab: một kỹ sư agent tại *Cymbal Travel* và cần sửa ba agent mẫu đang lỗi.
 Mỗi bản sửa minh hoạ một kỹ thuật cốt lõi của Agent Development Kit (ADK).
 
 | Agent | Vấn đề | Cách sửa | Kỹ thuật ADK |
@@ -50,4 +50,4 @@ Bộ test thay mô hình thật bằng một `BaseLlm` giả có kịch bản s�
 ## Ghi chú
 
 - Lab dùng thông tin đăng nhập Agent Platform của Qwiklabs (`GOOGLE_GENAI_USE_ENTERPRISE=true`). Khi chạy trên máy, một API key AI Studio ở gói miễn phí là đủ.
-- Ở ADK 2.17, `SequentialAgent` đã bị đánh dấu lỗi thời và được thay bằng `Workflow`. Tôi vẫn giữ `SequentialAgent` để bám sát lab.
+- Ở ADK 2.17, `SequentialAgent` đã bị đánh dấu lỗi thời và được thay bằng `Workflow`. `SequentialAgent` vẫn được giữ để bám sát lab.

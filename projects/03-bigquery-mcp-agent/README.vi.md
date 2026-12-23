@@ -1,6 +1,6 @@
 # 03 · Data Agent: Gemini + BigQuery MCP Server + Cloud Run
 
-[English](README.md) · **Tiếng Việt** · [Xem bản đồ trạm & luồng agent](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi#p3)
+[English](README.md) · **Tiếng Việt** · [Xem bản đồ trạm & luồng agent](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi#p3)
 
 Câu hỏi kinh doanh: *"Ngân sách đủ cho 3 xe cà phê. Nên đặt xe ở trạm Citi Bike nào?"*
 
@@ -26,7 +26,7 @@ sequenceDiagram
 - **Đặc quyền tối thiểu ở tầng công cụ:** `tool_filter` chỉ mở các công cụ đọc. Agent không thể sửa dữ liệu.
 - **Không cần credential khi import:** ADC được tải lười ở lần gọi MCP đầu tiên. Project ID được truyền qua instruction provider, nhờ đó test chạy offline được.
 - **Chống prompt injection:** nội dung bảng được coi là dữ liệu, không phải chỉ thị.
-- **SQL tham chiếu:** [`sql/coffee_truck_stations.sql`](sql/coffee_truck_stations.sql) là truy vấn chuẩn tôi tự viết để đối chiếu với agent. Nó xếp hạng các chuyến xuất phát 07:00–10:00 ngày thường và xử lý phép join giữa station id kiểu `INT64` và `STRING`.
+- **SQL tham chiếu:** [`sql/coffee_truck_stations.sql`](sql/coffee_truck_stations.sql) là truy vấn chuẩn độc lập để đối chiếu câu trả lời của agent. Nó xếp hạng các chuyến xuất phát 07:00–10:00 ngày thường và xử lý phép join giữa station id kiểu `INT64` và `STRING`.
 - **Demo tĩnh miễn phí:** script [`snapshot_citibike.py`](scripts/snapshot_citibike.py) lưu ảnh chụp có ghi ngày của dữ liệu trạm GBFS công khai, hiển thị thành bản đồ trên GitHub Pages mà không cần backend.
 
 ## Chạy trên máy
@@ -35,4 +35,4 @@ sequenceDiagram
 Các lệnh nằm trong [README tiếng Anh](README.md#run-locally).
 
 > Codelab triển khai với `--allow-unauthenticated`, nghĩa là *bất kỳ ai* cũng có thể chạy truy vấn BigQuery tính phí vào project của bạn.
-> Tôi triển khai ở chế độ riêng tư và truy cập qua `gcloud run services proxy` bằng danh tính IAM của chính mình, cách này miễn phí.
+> Dịch vụ được triển khai ở chế độ riêng tư và truy cập qua `gcloud run services proxy` bằng danh tính IAM của người gọi, cách này miễn phí.

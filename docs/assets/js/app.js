@@ -1,4 +1,4 @@
-/* Shared page shell for the portfolio hub and every category page.
+/* Shared page shell for the showcase pages.
  *
  * - List view <-> detail view by hash: #id (or #id-anything) opens
  *   <section class="project" id="id"> inside #detail-view.

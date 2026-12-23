@@ -1,21 +1,21 @@
 # AI Agent trên Google Cloud: 5 dự án hướng tới production
 
-[English](README.md) · **Tiếng Việt** · **[▶ Trang trình diễn tương tác](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi)**
+[English](README.md) · **Tiếng Việt** · **[▶ Trang trình diễn tương tác](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi)**
 
 [![CI](https://github.com/sylvandao/cloud-run-ai-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/sylvandao/cloud-run-ai-agents/actions/workflows/ci.yml)
 
-Tôi xây dựng các dự án này trong quá trình học các codelab về Cloud Run thuộc chương trình **Gen AI Academy (APAC)** của Google.
+Các dự án này được xây dựng trong quá trình học các codelab về Cloud Run thuộc chương trình **Gen AI Academy (APAC)** của Google.
 Mỗi dự án đi xa hơn hướng dẫn gốc theo những cách mà một đội kỹ thuật sẽ kỳ vọng:
 
 - **Bảo mật là ưu tiên.** Công cụ và service account đặc quyền tối thiểu, phê duyệt của con người được thực thi bằng code, chống prompt injection và XSS, không mở endpoint công khai có thể bị tính phí.
 - **Kiểm thử tất định.** 33 test offline chạy trên CI **không cần API key**. Các mô hình giả có kịch bản điều khiển `Runner` thật của ADK.
 - **Dễ hiểu.** Mỗi dự án có một demo tương tác trên GitHub Pages (lưu trữ miễn phí). Demo chạy trên trình duyệt với dữ liệu thật, và logic trên trình duyệt được đối chiếu với Python ở mỗi lần push.
 
-[![Xem trước](docs/assets/img/cards/showcase.jpg)](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi)
+[![Xem trước](docs/assets/img/cards/showcase.jpg)](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi)
 
 ## Các dự án
 
-| # | Dự án | Nội dung | Phần tôi bổ sung ngoài codelab |
+| # | Dự án | Nội dung | Phần bổ sung ngoài codelab |
 |---|---|---|---|
 | 01 | [**Kỹ thuật AI agent với ADK**](projects/01-adk-agent-engineering/README.vi.md) | Gọi công cụ (Google Search), đầu ra có cấu trúc bằng Pydantic, pipeline đa agent critic → reviser | Hợp đồng `extra="forbid"` nghiêm ngặt; test với LLM giả chứng minh state truyền giữa các agent |
 | 02 | [**Barista AI dùng RAG**](projects/02-rag-barista/README.vi.md) | Agent RAG chạy trên Streamlit + Cloud Run; tuỳ chọn Firestore Vector Search | Chuyển việc lọc chất gây dị ứng **từ prompt sang code**; các kịch bản kiểm thử của codelab thành test tự động |
@@ -51,7 +51,7 @@ Triển khai lên Cloud Run là tuỳ chọn; mỗi README đều có đầy đ�
 ## Ghi nhận
 
 Dựa trên các Google Codelab của Smitha Kolan, Balaji Subramaniam, Aron Eidelman và đội Google Cloud DevRel.
-Tôi mở rộng code, viết test, gia cố bảo mật và xây dựng trang trình diễn.
+Phần mở rộng code, test, gia cố bảo mật và trang trình diễn được phát triển thêm ngoài codelab.
 Dữ liệu trạm Citi Bike © Lyft Bikes and Scooters, LLC, sử dụng theo [Citi Bike Data License Agreement](https://citibikenyc.com/data-sharing-policy).
 
 **Tung (Sylvan) Dao** · [sylvandao.github.io](https://sylvandao.github.io/) · [LinkedIn](https://www.linkedin.com/in/sylvandao/)

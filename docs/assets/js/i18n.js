@@ -9,7 +9,7 @@
     'list.intro': 'Năm dự án AI agent xây bằng Gemini, Google ADK, MCP và Cloud Run, mỗi dự án đều được mở rộng và gia cố vượt ngoài codelab gốc. Mở từng dự án để xem cách hoạt động và thử demo tương tác.',
     'cat1.sub': 'Google Cloud Gen AI Academy (APAC) · 2026 · 5 dự án', 'sec.projects': 'Dự án',
     'tk.title': 'Công cụ', 'tk.agents': 'Agent', 'tk.data': 'Dữ liệu', 'tk.cloud': 'Cloud', 'tk.app': 'Ứng dụng', 'tk.quality': 'Chất lượng',
-    'toc.title': 'Trên trang này', 'nav.back': '← Danh mục dự án', 'nav.all': '← Tất cả dự án', 'nav.portfolio': 'Danh mục', 'nav.about': 'Giới thiệu', 'brand.sub': '/ Danh mục',
+    'toc.title': 'Trên trang này', 'nav.back': '← Sylvan Dao · Danh mục', 'nav.all': '← Tất cả dự án', 'nav.portfolio': 'Danh mục', 'nav.about': 'Giới thiệu', 'brand.sub': '/ Cloud Run AI Agents',
     'nav.path': 'Lộ trình', 'nav.stack': 'Công nghệ', 'nav.projects': 'Dự án',
     'hero.eyebrow': 'Portfolio · Google Cloud Gen AI Academy (APAC)',
     'hero.title': 'AI agent sẵn sàng cho production trên Google Cloud',

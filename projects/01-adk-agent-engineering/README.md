@@ -1,8 +1,8 @@
 # 01 · Engineering AI Agents with Google ADK
 
-**English** · [Tiếng Việt](README.vi.md) · [Live walkthrough](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p1)
+**English** · [Tiếng Việt](README.vi.md) · [Live walkthrough](https://sylvandao.github.io/cloud-run-ai-agents/#p1)
 
-The lab scenario: I'm an agent engineer at *Cymbal Travel* and need to repair three broken agent prototypes.
+The lab scenario: an agent engineer at *Cymbal Travel* needs to repair three broken agent prototypes.
 Each fix shows a core pattern in the Agent Development Kit (ADK).
 
 | Agent | Problem | Fix | ADK pattern |
@@ -50,4 +50,4 @@ The tests swap in a scripted fake `BaseLlm`. They check three things:
 ## Notes
 
 - The lab used Qwiklabs Agent Platform credentials (`GOOGLE_GENAI_USE_ENTERPRISE=true`). Locally, an AI Studio API key on the free tier is enough.
-- In ADK 2.17, `SequentialAgent` is deprecated in favour of `Workflow`. I kept `SequentialAgent` to stay faithful to the lab.
+- In ADK 2.17, `SequentialAgent` is deprecated in favour of `Workflow`. `SequentialAgent` is kept to stay faithful to the lab.

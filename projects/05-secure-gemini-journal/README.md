@@ -1,11 +1,11 @@
 # 05 · Secure Personal Gemini Journal: AI Studio Custom Instructions + Firebase + Cloud Run
 
-**English** · [Tiếng Việt](README.vi.md) · [Try the Firestore rules simulator](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p5)
+**English** · [Tiếng Việt](README.vi.md) · [Try the Firestore rules simulator](https://sylvandao.github.io/cloud-run-ai-agents/#p5)
 
 **Full source:** [sylvandao/gemini-reflections-journal](https://github.com/sylvandao/gemini-reflections-journal) (Next.js app, *BetterHuman*)
 
-This was the Cloud Run Build & Deploy social challenge. Before generating a single line of code, I configured **Google AI Studio** to *think like a security engineer*.
-Then I used it to build and grow an authenticated AI journaling app.
+This was the Cloud Run Build & Deploy social challenge. Before a single line of code was generated, **Google AI Studio** was configured to *think like a security engineer*.
+It was then used to build and grow an authenticated AI journaling app.
 
 ## Deliverables
 
@@ -25,7 +25,7 @@ flowchart LR
   SM[Secret Manager] -. runtime secrets .-> API
 ```
 
-## Phase 3: my feature enhancements
+## Phase 3: feature enhancements
 
 - **Bring-your-own-key, multi-provider AI.** Gemini (recommended), OpenAI, Anthropic and OpenRouter for reflections and summaries. Keys live **only in tab memory**: never in cookies, storage, Firestore or logs.
 - **Live Voice**: one consolidated voice-conversation launcher, plus a separate inline dictation input.
@@ -54,7 +54,7 @@ match /users/{userId}/entries/{entryId} {
 }
 ```
 
-The [GitHub Pages simulator](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p5) lets you pick a signed-in user and a document path and see whether the rule allows or denies the request.
+The [GitHub Pages simulator](https://sylvandao.github.io/cloud-run-ai-agents/#p5) lets you pick a signed-in user and a document path and see whether the rule allows or denies the request.
 
 ## Deploy & verify
 

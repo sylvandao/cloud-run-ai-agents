@@ -1,5 +1,5 @@
 /* Minimal, theme-aware SVG thumbnails for the Cloud Run AI Agents projects.
- * Registers into window.THUMBS so the portfolio hub can reuse them;
+ * Registers into window.THUMBS for app.js;
  * data paths resolve against this script's own location.
  */
 (function () {
