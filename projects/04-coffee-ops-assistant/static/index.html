@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Shop Ops Assistant</title>
+  <!-- Pinned versions + Subresource Integrity -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"
+          integrity="sha384-/TQbtLCAerC3jgaim+N78RZSDYV7ryeoBCVqTuzRrFec2akfBkHS7ACQ3PQhvMVi" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"
+          integrity="sha384-+VfUPEb0PdtChMwmBcBmykRMDd+v6D/oFmB3rZM/puCMDYcIvF968OimRh4KQY9a" crossorigin="anonymous"></script>
+  <style>
+    :root { --bg:#FAF8F6; --ink:#3E2723; --muted:#8D6E63; --line:#D7CCC8; --accent:#6D4C41; }
+    * { box-sizing: border-box; }
+    body { display:flex; height:100vh; margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); }
+    aside { width:260px; background:#3E2723; color:#EFEBE9; padding:20px; }
+    aside h1 { font-size:1.2rem; border-bottom:1px solid #5D4037; padding-bottom:10px; }
+    aside p { font-size:.9rem; opacity:.85; line-height:1.5; }
+    main { flex:1; display:flex; flex-direction:column; background:var(--bg); min-width:0; }
+    #log { flex:1; overflow-y:auto; padding:20px; background:#F5EFEB; }
+    .msg { margin:0 0 14px; padding:12px 16px; border-radius:8px; max-width:85%; line-height:1.5; border:1px solid var(--line); }
+    .user { background:#EFEBE9; margin-left:auto; }
+    .agent { background:#fff; }
+    .system, .status { background:transparent; border:none; color:var(--muted); font-style:italic; padding:4px 0; }
+    .who { font-weight:600; font-size:.85rem; color:var(--muted); margin-bottom:4px; }
+    .msg table { border-collapse:collapse; width:100%; } .msg th,.msg td { border:1px solid var(--line); padding:6px 8px; }
+    form { display:flex; gap:10px; padding:16px; border-top:1px solid var(--line); }
+    textarea { flex:1; padding:12px; border-radius:6px; border:1px solid var(--line); font:inherit; resize:vertical; min-height:48px; }
+    button { padding:0 22px; background:var(--accent); color:#fff; border:none; border-radius:6px; font-weight:600; cursor:pointer; }
+    button:focus-visible, textarea:focus-visible { outline:2px solid #8D6E63; outline-offset:2px; }
+    @media (max-width:720px){ aside{ display:none; } }
+  </style>
+</head>
+<body>
+  <aside>
+    <h1>☕ Coffee Shop Ops</h1>
+    <p>Paste this year's graduation schedule. The assistant analyses last year's POS data in a sandbox and proposes staffing and stock tasks.</p>
+    <p>It can only write to your TODO sheet after you reply with an explicit <b>yes</b>.</p>
+  </aside>
+  <main>
+    <div id="log" aria-live="polite"></div>
+    <form id="f">
+      <textarea id="msg" maxlength="4000" placeholder="Message the assistant… (Enter to send, Shift+Enter for a new line)" aria-label="Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </main>
+  <script>
+    const log = document.getElementById('log');
+    const input = document.getElementById('msg');
+    const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
+    const ws = new WebSocket(`${proto}//${location.host}/ws`);
+    let statusEl = null;
+
+    function add(role, text) {
+      if (statusEl) { statusEl.remove(); statusEl = null; }
+      const el = document.createElement('div');
+      el.className = `msg ${role}`;
+      if (role === 'agent') {
+        const who = document.createElement('div'); who.className = 'who'; who.textContent = 'Assistant';
+        const body = document.createElement('div');
+        // Model output is untrusted: render markdown, then sanitise before inserting.
+        body.innerHTML = DOMPurify.sanitize(marked.parse(text));
+        el.append(who, body);
+      } else {
+        el.textContent = text;            // user/system text is never parsed as HTML
+      }
+      log.appendChild(el);
+      if (role === 'status') statusEl = el;
+      log.scrollTop = log.scrollHeight;
+    }
+
+    ws.onmessage = (e) => { const m = JSON.parse(e.data); add(m.role, m.text); };
+    ws.onclose = () => add('system', 'Disconnected. Refresh the page to reconnect.');
+
+    function send() {
+      const text = input.value.trim();
+      if (!text || ws.readyState !== WebSocket.OPEN) return;
+      add('user', text); ws.send(text); input.value = '';
+    }
+    document.getElementById('f').addEventListener('submit', (e) => { e.preventDefault(); send(); });
+    input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } });
+  </script>
+</body>
+</html>

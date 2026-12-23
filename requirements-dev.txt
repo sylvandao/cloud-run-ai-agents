@@ -1,0 +1,10 @@
+# Everything needed to run the offline test suite (no API keys, no GCP project).
+google-adk>=2.4,<3
+mcp>=1.29,<2
+pydantic>=2,<3
+fastapi>=0.110,<1
+uvicorn>=0.29,<1
+google-auth>=2.29,<3
+google-api-python-client>=2.120,<3
+pytest>=8,<9
+pytest-asyncio>=0.23,<2

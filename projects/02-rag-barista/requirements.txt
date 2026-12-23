@@ -1,0 +1,5 @@
+google-adk>=2.4,<3
+streamlit>=1.58,<2
+# Optional Firestore Vector Search backend (MENU_BACKEND=firestore)
+google-cloud-firestore>=2.27,<3
+google-genai>=2.11,<3
