@@ -48,7 +48,7 @@
   function line(container, opts) {
     const { xs, series, yMax, threshold, unit = '', xFmt = (v) => v, marks = [] } = opts;
     container.replaceChildren();
-    const W = 560, H = 250, m = { t: 14, r: 44, b: 28, l: 34 };
+    const W = Math.max(300, Math.min(container.clientWidth || 560, 640)), H = W < 420 ? 220 : 250, m = { t: 14, r: 52, b: 28, l: 30 };
     const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': opts.label || '' }, container);
     const x = (i) => m.l + (i / (xs.length - 1)) * (W - m.l - m.r);
     const y = (v) => H - m.b - (v / yMax) * (H - m.t - m.b);
@@ -58,7 +58,8 @@
       el('line', { x1: m.l, x2: W - m.r, y1: y(t), y2: y(t), 'stroke-width': 1 }, ax);
       text(ax, m.l - 6, y(t) + 4, String(t), { 'text-anchor': 'end' });
     });
-    xs.forEach((v, i) => { if (i % 2 === 0) text(ax, x(i), H - 8, xFmt(v), { 'text-anchor': 'middle' }); });
+    const step = W < 420 ? 4 : 2;
+    xs.forEach((v, i) => { if (i % step === 0) text(ax, x(i), H - 8, xFmt(v), { 'text-anchor': 'middle' }); });
     if (threshold !== undefined) {
       el('line', { x1: m.l, x2: W - m.r, y1: y(threshold), y2: y(threshold), stroke: css('--text-secondary'),
                    'stroke-width': 1, 'stroke-dasharray': '4 4' }, svg);
@@ -98,7 +99,7 @@
   /* ---------- horizontal bar chart (ranked) ---------- */
   function hbar(container, items, opts = {}) {
     container.replaceChildren();
-    const rowH = 30, W = 520, m = { l: 168, r: 70 };
+    const W = Math.max(300, Math.min(container.clientWidth || 520, 600)), rowH = 30, m = { l: W < 420 ? 130 : 168, r: W < 420 ? 46 : 70 };
     const H = items.length * rowH + 6;
     const max = Math.max(opts.max || 1, ...items.map((d) => d.value));
     const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': opts.label || '' }, container);

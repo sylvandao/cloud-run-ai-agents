@@ -5,6 +5,12 @@
  */
 (function () {
   const VI = {
+    'list.title': 'Dự án', 'list.intro': 'Các dự án kỹ thuật tiêu biểu, nhóm theo chương trình. Mở từng dự án để xem cách hoạt động và thử demo tương tác.',
+    'cat1.title': 'Cloud Run AI Agents', 'cat1.sub': 'Google Cloud Gen AI Academy (APAC) · 2026 · 5 dự án',
+    'cat2.title': 'Kỹ thuật LLM', 'cat2.sub': 'Tinh chỉnh mô hình mở trên một GPU',
+    'lora.title': 'Tóm tắt văn bản pháp lý với Llama 3.1', 'lora.tag': 'QLoRA · PEFT · Hugging Face · Đánh giá ROUGE',
+    'cat3.title': 'Kỹ thuật Tài chính · WorldQuant University', 'cat3.sub': 'Sắp ra mắt.',
+    'toc.title': 'Trên trang này', 'nav.back': '← Tất cả dự án', 'nav.about': 'Giới thiệu', 'brand.sub': '/ Dự án',
     'nav.path': 'Lộ trình', 'nav.stack': 'Công nghệ', 'nav.projects': 'Dự án',
     'hero.eyebrow': 'Portfolio · Google Cloud Gen AI Academy (APAC)',
     'hero.title': 'AI agent sẵn sàng cho production trên Google Cloud',
@@ -16,11 +22,11 @@
     'stat.lang': 'tài liệu và demo song ngữ hoàn chỉnh',
     'path.title': 'Lộ trình học',
     'path.sub': 'Mỗi bước thêm một năng lực: công cụ, truy xuất, dữ liệu ngoài qua MCP, thực thi code an toàn, rồi tới một sản phẩm hoàn chỉnh có xác thực.',
-    'p1.short': 'Xây dựng agent với ADK', 'p1.tag': 'Công cụ · đầu ra có cấu trúc · đa agent',
-    'p2.short': 'Barista AI dùng RAG', 'p2.tag': 'Truy xuất · an toàn dị ứng · Streamlit',
-    'p3.short': 'Data agent BigQuery MCP', 'p3.tag': 'MCP · text-to-SQL · công cụ chỉ đọc',
-    'p4.short': 'Trợ lý vận hành với sandbox', 'p4.tag': 'Thực thi code · Sheets · human-in-the-loop',
-    'p5.short': 'Nhật ký Gemini bảo mật', 'p5.tag': 'AI Studio · Firebase Auth · Firestore rules',
+    'p1.short': 'Xây dựng agent với ADK', 'p1.tag': 'Google ADK · Gọi công cụ · Đầu ra có cấu trúc · Đa agent',
+    'p2.short': 'Barista AI dùng RAG', 'p2.tag': 'RAG · Truy xuất an toàn dị ứng · Streamlit · Cloud Run',
+    'p3.short': 'Data agent BigQuery MCP', 'p3.tag': 'MCP · BigQuery · Text-to-SQL · Công cụ chỉ đọc',
+    'p4.short': 'Trợ lý vận hành với sandbox', 'p4.tag': 'Sandbox thực thi code · Google Sheets · Human-in-the-loop',
+    'p5.short': 'Nhật ký Gemini bảo mật', 'p5.tag': 'AI Studio · Firebase Auth · Firestore rules · Secret Manager',
     'stack.title': 'Công nghệ sử dụng', 'stack.sub': 'Các mục được tô đậm xuất hiện trong ít nhất ba trên năm dự án.',
     'stack.ai': 'AI &amp; agent', 'stack.cloud': 'Google Cloud', 'stack.eng': 'Kỹ thuật phần mềm', 'stack.sec': 'Bảo mật &amp; chất lượng',
 
@@ -108,7 +114,7 @@
       why_role: 'Users cannot change their own role (privilege escalation blocked).', why_default: 'No rule matches, so the default deny applies.',
       why_audit_ok: 'Append-only: signed-in users may create entries with their own actorId.', why_audit_bad: 'actorId must equal request.auth.uid; users cannot edit audit logs.',
       th_zone: 'Threat zone', th_risk: 'Risk', th_fix: 'Countermeasure',
-      play: '▶ Step through', replay: '↺ Replay', 'day.sat': 'Saturday', 'day.sun': 'Sunday',
+      play: '▶ Step through', replay: '↺ Replay', prev: 'Previous', next: 'Next', 'day.sat': 'Saturday', 'day.sun': 'Sunday',
     },
     vi: {
       valid: 'Hợp lệ: hệ thống đặt chỗ dùng được.', invalid: 'Bị từ chối:',
@@ -136,7 +142,7 @@
       why_role: 'Người dùng không thể tự đổi role (chặn leo thang đặc quyền).', why_default: 'Không có rule nào khớp, nên áp dụng từ chối mặc định.',
       why_audit_ok: 'Chỉ ghi thêm: người dùng đã đăng nhập được tạo bản ghi với actorId của chính mình.', why_audit_bad: 'actorId phải bằng request.auth.uid; người dùng không được sửa nhật ký kiểm toán.',
       th_zone: 'Vùng đe doạ', th_risk: 'Rủi ro', th_fix: 'Biện pháp',
-      play: '▶ Chạy từng bước', replay: '↺ Chạy lại', 'day.sat': 'Thứ Bảy', 'day.sun': 'Chủ Nhật',
+      play: '▶ Chạy từng bước', replay: '↺ Chạy lại', prev: 'Trước', next: 'Tiếp', 'day.sat': 'Thứ Bảy', 'day.sun': 'Chủ Nhật',
     },
   };
 

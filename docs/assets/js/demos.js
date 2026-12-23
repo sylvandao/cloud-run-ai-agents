@@ -269,5 +269,6 @@
   });
   document.addEventListener('langchange', () => { if (document.readyState !== 'loading') { renderAll(); if (HITL.started) { HITL.started = false; renderPos(); } } });
   document.addEventListener('themechange', () => { renderRag(); renderMap(); renderPos(); });
+  document.addEventListener('relayout', () => { renderRag(); renderPos(); });
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { renderRag(); renderMap(); renderPos(); });
 })();
