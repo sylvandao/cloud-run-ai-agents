@@ -3,16 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects · Sylvan (Tung) Dao</title>
+  <title>Cloud Run AI Agents · Sylvan (Tung) Dao</title>
   <meta name="description" content="Five production-minded AI agent projects built with Gemini, Google ADK, MCP, BigQuery, Firestore and Cloud Run. Interactive demos, bilingual EN/VI.">
   <meta property="og:title" content="AI Agents on Google Cloud · Sylvan Dao">
   <meta property="og:description" content="Gemini · ADK · MCP · BigQuery · Firestore · Cloud Run. Five projects with interactive demos.">
-  <meta property="og:image" content="https://sylvandao.github.io/cloud-run-ai-agents/assets/img/preview.png">
-  <meta property="og:url" content="https://sylvandao.github.io/cloud-run-ai-agents/">
+  <meta property="og:image" content="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/assets/img/preview.png">
+  <meta property="og:url" content="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/">
+  <link rel="canonical" href="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
   <link rel="stylesheet" href="assets/css/site.css">
   <script>
+    // This page now lives in the portfolio hub; keep old links working.
+    if (location.hostname === 'sylvandao.github.io' && location.pathname.startsWith('/cloud-run-ai-agents'))
+      location.replace('/portfolio/cloud-run-ai-agents/' + location.search + location.hash);
     // Apply saved theme before paint to avoid a flash.
     try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -20,9 +24,9 @@
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="https://sylvandao.github.io/">Sylvan Dao <span data-i18n="brand.sub">/ Projects</span></a>
+    <a class="brand" href="https://sylvandao.github.io/portfolio/">Sylvan Dao <span data-i18n="brand.sub">/ Portfolio</span></a>
     <nav class="links" aria-label="Site">
-      <a href="#top" data-i18n="nav.projects">Projects</a>
+      <a href="https://sylvandao.github.io/portfolio/" data-i18n="nav.portfolio">Portfolio</a>
       <a href="https://sylvandao.github.io/" data-i18n="nav.about">About</a>
       <a href="https://github.com/sylvandao">GitHub</a>
     </nav>
@@ -40,72 +44,66 @@
   <!-- ================= LIST VIEW ================= -->
   <div id="list-view" class="wrap layout">
     <article class="content">
-      <h1 class="page-title" data-i18n="list.title">Projects</h1>
-      <p class="intro" data-i18n="list.intro">Selected engineering work, grouped by programme. Open a project to see how it works and try its interactive demo.</p>
+      <p class="crumbs-top"><a href="https://sylvandao.github.io/portfolio/" data-i18n="nav.back">← Portfolio</a></p>
+      <h1 class="page-title" data-i18n="list.title">Cloud Run AI Agents</h1>
+      <p class="intro" data-i18n="list.intro">Five AI agent projects built with Gemini, Google ADK, MCP and Cloud Run, each extended and hardened beyond its codelab. Open a project to see how it works and try its interactive demo.</p>
 
-      <section class="cat" id="cloud-run-ai-agents">
-        <h2 data-i18n="cat1.title">Cloud Run AI Agents</h2>
+      <section class="cat" id="projects">
+        <h2 data-i18n="sec.projects">Projects</h2>
         <p class="cat-sub"><span data-i18n="cat1.sub">Google Cloud Gen AI Academy (APAC) · 2026 · 5 projects</span> · <a href="https://github.com/sylvandao/cloud-run-ai-agents">GitHub ↗</a></p>
         <div class="cards">
         <a class="pcard" href="#p1">
           <div class="thumb" data-thumb="p1" aria-hidden="true"></div>
-          <h3><span class="num">01</span> <span data-i18n="p1.short">Engineering agents with ADK</span></h3>
+          <h3><span class="num">01</span> <span class="t" data-i18n="p1.short">Engineering agents with ADK</span></h3>
           <p data-i18n="p1.tag">Google ADK · Tool calling · Structured output · Multi-agent</p>
         </a>
         <a class="pcard" href="#p2">
           <div class="thumb" data-thumb="p2" aria-hidden="true"></div>
-          <h3><span class="num">02</span> <span data-i18n="p2.short">RAG AI barista</span></h3>
+          <h3><span class="num">02</span> <span class="t" data-i18n="p2.short">RAG AI barista</span></h3>
           <p data-i18n="p2.tag">RAG · Allergen-safe retrieval · Streamlit · Cloud Run</p>
         </a>
         <a class="pcard" href="#p3">
           <div class="thumb" data-thumb="p3" aria-hidden="true"></div>
-          <h3><span class="num">03</span> <span data-i18n="p3.short">BigQuery MCP data agent</span></h3>
+          <h3><span class="num">03</span> <span class="t" data-i18n="p3.short">BigQuery MCP data agent</span></h3>
           <p data-i18n="p3.tag">MCP · BigQuery · Text-to-SQL · Read-only tools</p>
         </a>
         <a class="pcard" href="#p4">
           <div class="thumb" data-thumb="p4" aria-hidden="true"></div>
-          <h3><span class="num">04</span> <span data-i18n="p4.short">Ops assistant with sandbox</span></h3>
+          <h3><span class="num">04</span> <span class="t" data-i18n="p4.short">Ops assistant with sandbox</span></h3>
           <p data-i18n="p4.tag">Code sandbox · Google Sheets · Human-in-the-loop</p>
         </a>
         <a class="pcard" href="#p5">
           <div class="thumb" data-thumb="p5" aria-hidden="true"></div>
-          <h3><span class="num">05</span> <span data-i18n="p5.short">Secure Gemini journal</span></h3>
+          <h3><span class="num">05</span> <span class="t" data-i18n="p5.short">Secure Gemini journal</span></h3>
           <p data-i18n="p5.tag">AI Studio · Firebase Auth · Firestore rules · Secret Manager</p>
         </a>
         </div>
       </section>
 
-      <section class="cat" id="llm-engineering">
-        <h2 data-i18n="cat2.title">LLM Engineering</h2>
-        <p class="cat-sub" data-i18n="cat2.sub">Fine-tuning open models on a single GPU</p>
-        <div class="cards">
-        <a class="pcard" href="https://github.com/sylvandao/llama31-legal-summarization-qlora">
-          <div class="thumb" data-thumb="lora" aria-hidden="true"></div>
-          <h3><span data-i18n="lora.title">Llama 3.1 legal summarization</span> <span class="ext">↗</span></h3>
-          <p data-i18n="lora.tag">QLoRA · PEFT · Hugging Face · ROUGE evaluation</p>
-        </a>
-        </div>
-      </section>
-
-      <section class="cat" id="financial-engineering">
-        <h2 data-i18n="cat3.title">Financial Engineering · WorldQuant University</h2>
-        <p class="cat-sub" data-i18n="cat3.sub">Coming soon.</p>
+      <section class="cat" id="toolkit">
+        <h2 data-i18n="tk.title">Toolkit</h2>
+        <dl class="toolkit">
+          <dt data-i18n="tk.agents">Agents</dt><dd>Google ADK · Gemini · tool calling · structured output · multi-agent pipelines · MCP</dd>
+          <dt data-i18n="tk.data">Data</dt><dd>BigQuery · Firestore (incl. vector search) · Google Sheets API</dd>
+          <dt data-i18n="tk.cloud">Cloud</dt><dd>Cloud Run · Secret Manager · least-privilege service accounts · Firebase Auth</dd>
+          <dt data-i18n="tk.app">Apps</dt><dd>FastAPI · WebSockets · Streamlit · AI Studio</dd>
+          <dt data-i18n="tk.quality">Quality</dt><dd>pytest with fake LLMs · Python / JavaScript parity tests · GitHub Actions</dd>
+        </dl>
       </section>
     </article>
 
     <aside class="toc" aria-label="On this page">
       <p class="toc-title" data-i18n="toc.title">On this page</p>
       <ul>
-        <li><a href="#cloud-run-ai-agents" data-cat data-i18n="cat1.title">Cloud Run AI Agents</a></li>
-        <li><a href="#llm-engineering" data-cat data-i18n="cat2.title">LLM Engineering</a></li>
-        <li><a href="#financial-engineering" data-cat data-i18n="cat3.title">Financial Engineering · WorldQuant University</a></li>
+        <li><a href="#projects" data-cat data-i18n="sec.projects">Projects</a></li>
+        <li><a href="#toolkit" data-cat data-i18n="tk.title">Toolkit</a></li>
       </ul>
     </aside>
   </div>
 
-  <!-- ================= DETAIL VIEW (one project at a time) ================= -->
+  <!-- ================= DETAIL VIEW ================= -->
   <div id="detail-view" hidden>
-    <div class="wrap crumbs"><a href="#cloud-run-ai-agents" data-i18n="nav.back">← All projects</a> <span class="muted">/ Cloud Run AI Agents</span></div>
+    <div class="wrap crumbs"><a href="#projects" data-i18n="nav.all">← All projects</a> <span class="muted">/ Cloud Run AI Agents</span></div>
   <!-- ================= P1 ================= -->
   <section class="project" id="p1"><div class="wrap">
     <div class="project-head">
@@ -359,6 +357,7 @@ LIMIT 3;</pre>
 <script src="assets/js/logic.js"></script>
 <script src="assets/js/charts.js"></script>
 <script src="assets/js/demos.js"></script>
+<script src="assets/js/thumbs.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

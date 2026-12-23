@@ -1,6 +1,6 @@
 # 01 · Kỹ thuật xây dựng AI Agent với Google ADK
 
-[English](README.md) · **Tiếng Việt** · [Xem trực quan](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi#p1)
+[English](README.md) · **Tiếng Việt** · [Xem trực quan](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi#p1)
 
 Bối cảnh lab: tôi là kỹ sư agent tại *Cymbal Travel* và cần sửa ba agent mẫu đang lỗi.
 Mỗi bản sửa minh hoạ một kỹ thuật cốt lõi của Agent Development Kit (ADK).

@@ -322,3 +322,35 @@ html { scroll-padding-top: 80px; }
   .demo .grid-2, .grid-2 { gap: 12px; }
   .card { padding: 16px; }
 }
+
+/* ---------- shared portfolio additions: figures, toolkit, lightbox ---------- */
+.crumbs-top { margin: 0 0 6px; font-size: .9rem; }
+.mini { text-transform: uppercase; letter-spacing: .1em; font-size: .72rem; font-weight: 700; color: var(--text-secondary); margin: 6px 0 6px; }
+.pcard h3 .num { font-variant-numeric: tabular-nums; }
+.synth { margin: 0; }
+.synth img, .figs img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
+.synth figcaption, .figs figcaption { font-size: .84rem; color: var(--text-secondary); margin-top: 8px; }
+a.fig { display: block; cursor: zoom-in; }
+a.fig:hover img { border-color: var(--accent); }
+a.fig.narrow img { max-width: 360px; margin: 0 auto; }
+.gwp { margin-top: 34px; padding-top: 26px; border-top: 1px dashed var(--line); }
+.gwp h3 { font-size: 1.15rem; margin: 0 0 4px; letter-spacing: -.01em; }
+.gwp h3 .num { font-family: var(--mono); font-size: .8rem; color: var(--accent); margin-right: 6px; }
+.gwp > p { margin: 0 0 16px; max-width: 76ch; }
+.figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.figs figure { margin: 0; }
+.cards.cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.toolkit { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 10px 18px; margin: 0; font-size: .92rem; }
+.toolkit dt { font-weight: 600; }
+.toolkit dd { margin: 0; color: var(--text-secondary); }
+#lightbox { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 94vh; }
+#lightbox::backdrop { background: rgba(10, 10, 10, .82); }
+#lightbox figure { margin: 0; cursor: zoom-out; }
+#lightbox img { display: block; max-width: 96vw; max-height: 86vh; width: auto; height: auto; border-radius: 8px; background: #fff; }
+#lightbox figcaption { color: #eee; font-size: .9rem; margin-top: 10px; text-align: center; }
+@media (max-width: 760px) {
+  .figs { grid-template-columns: 1fr; }
+  .toolkit { grid-template-columns: 1fr; gap: 2px; }
+  .toolkit dd { margin-bottom: 10px; }
+}
+@media (max-width: 560px) { .cards.cards-2 { grid-template-columns: 1fr; } }

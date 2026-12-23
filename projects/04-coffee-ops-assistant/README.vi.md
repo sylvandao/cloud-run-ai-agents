@@ -1,6 +1,6 @@
 # 04 · Trợ lý vận hành: Cloud Run Sandbox + Google Sheets + Human-in-the-Loop
 
-[English](README.md) · **Tiếng Việt** · [Mở dashboard tương tác](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi#p4)
+[English](README.md) · **Tiếng Việt** · [Mở dashboard tương tác](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi#p4)
 
 Một quán cà phê ở thị trấn đại học đang chuẩn bị cho tuần lễ tốt nghiệp. Agent ADK sẽ:
 

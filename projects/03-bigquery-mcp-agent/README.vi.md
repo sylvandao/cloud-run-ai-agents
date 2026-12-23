@@ -1,6 +1,6 @@
 # 03 · Data Agent: Gemini + BigQuery MCP Server + Cloud Run
 
-[English](README.md) · **Tiếng Việt** · [Xem bản đồ trạm & luồng agent](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi#p3)
+[English](README.md) · **Tiếng Việt** · [Xem bản đồ trạm & luồng agent](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi#p3)
 
 Câu hỏi kinh doanh: *"Ngân sách đủ cho 3 xe cà phê. Nên đặt xe ở trạm Citi Bike nào?"*
 

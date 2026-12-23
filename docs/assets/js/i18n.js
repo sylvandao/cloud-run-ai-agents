@@ -5,12 +5,11 @@
  */
 (function () {
   const VI = {
-    'list.title': 'Dự án', 'list.intro': 'Các dự án kỹ thuật tiêu biểu, nhóm theo chương trình. Mở từng dự án để xem cách hoạt động và thử demo tương tác.',
-    'cat1.title': 'Cloud Run AI Agents', 'cat1.sub': 'Google Cloud Gen AI Academy (APAC) · 2026 · 5 dự án',
-    'cat2.title': 'Kỹ thuật LLM', 'cat2.sub': 'Tinh chỉnh mô hình mở trên một GPU',
-    'lora.title': 'Tóm tắt văn bản pháp lý với Llama 3.1', 'lora.tag': 'QLoRA · PEFT · Hugging Face · Đánh giá ROUGE',
-    'cat3.title': 'Kỹ thuật Tài chính · WorldQuant University', 'cat3.sub': 'Sắp ra mắt.',
-    'toc.title': 'Trên trang này', 'nav.back': '← Tất cả dự án', 'nav.about': 'Giới thiệu', 'brand.sub': '/ Dự án',
+    'list.title': 'Cloud Run AI Agents',
+    'list.intro': 'Năm dự án AI agent xây bằng Gemini, Google ADK, MCP và Cloud Run, mỗi dự án đều được mở rộng và gia cố vượt ngoài codelab gốc. Mở từng dự án để xem cách hoạt động và thử demo tương tác.',
+    'cat1.sub': 'Google Cloud Gen AI Academy (APAC) · 2026 · 5 dự án', 'sec.projects': 'Dự án',
+    'tk.title': 'Công cụ', 'tk.agents': 'Agent', 'tk.data': 'Dữ liệu', 'tk.cloud': 'Cloud', 'tk.app': 'Ứng dụng', 'tk.quality': 'Chất lượng',
+    'toc.title': 'Trên trang này', 'nav.back': '← Danh mục dự án', 'nav.all': '← Tất cả dự án', 'nav.portfolio': 'Danh mục', 'nav.about': 'Giới thiệu', 'brand.sub': '/ Danh mục',
     'nav.path': 'Lộ trình', 'nav.stack': 'Công nghệ', 'nav.projects': 'Dự án',
     'hero.eyebrow': 'Portfolio · Google Cloud Gen AI Academy (APAC)',
     'hero.title': 'AI agent sẵn sàng cho production trên Google Cloud',

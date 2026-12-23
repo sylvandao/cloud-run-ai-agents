@@ -1,6 +1,6 @@
 # AI Agents on Google Cloud: 5 production-minded projects
 
-**English** · [Tiếng Việt](README.vi.md) · **[▶ Live interactive showcase](https://sylvandao.github.io/cloud-run-ai-agents/)**
+**English** · [Tiếng Việt](README.vi.md) · **[▶ Live interactive showcase](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/)**
 
 [![CI](https://github.com/sylvandao/cloud-run-ai-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/sylvandao/cloud-run-ai-agents/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
@@ -15,7 +15,7 @@ Each one goes beyond the tutorial in the same ways an engineering team would exp
 - **Deterministic tests.** 33 offline tests run in CI with **no API keys**. Scripted fake models drive the real ADK `Runner`.
 - **Explainable.** Every project has an interactive demo on GitHub Pages (free hosting). The demos run in your browser on real data, and the browser logic is checked against the Python on every push.
 
-[![Showcase preview](docs/assets/img/cards/showcase.jpg)](https://sylvandao.github.io/cloud-run-ai-agents/)
+[![Showcase preview](docs/assets/img/cards/showcase.jpg)](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/)
 
 ## Projects
 
@@ -29,12 +29,12 @@ Each one goes beyond the tutorial in the same ways an engineering team would exp
 
 <table>
 <tr>
-<td width="50%"><a href="https://sylvandao.github.io/cloud-run-ai-agents/#p2"><img src="docs/assets/img/cards/rag.jpg" alt="RAG retrieval demo"></a><br><sub><b>02</b> · Retrieval and allergen filtering, live in the browser</sub></td>
-<td width="50%"><a href="https://sylvandao.github.io/cloud-run-ai-agents/#p3"><img src="docs/assets/img/cards/bigquery-mcp.jpg" alt="BigQuery MCP agent plan and station map"></a><br><sub><b>03</b> · Agent tool plan, reference SQL, 2,521 real Citi Bike stations</sub></td>
+<td width="50%"><a href="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p2"><img src="docs/assets/img/cards/rag.jpg" alt="RAG retrieval demo"></a><br><sub><b>02</b> · Retrieval and allergen filtering, live in the browser</sub></td>
+<td width="50%"><a href="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p3"><img src="docs/assets/img/cards/bigquery-mcp.jpg" alt="BigQuery MCP agent plan and station map"></a><br><sub><b>03</b> · Agent tool plan, reference SQL, 2,521 real Citi Bike stations</sub></td>
 </tr>
 <tr>
-<td><a href="https://sylvandao.github.io/cloud-run-ai-agents/#p4"><img src="docs/assets/img/cards/ops-hitl.jpg" alt="POS dashboard and playbook findings"></a><br><sub><b>04</b> · POS analytics, playbook findings, approval gate</sub></td>
-<td><a href="https://sylvandao.github.io/cloud-run-ai-agents/#p5"><img src="docs/assets/img/cards/secure-journal.jpg" alt="Firestore rules simulator"></a><br><sub><b>05</b> · Firestore rules simulator and threat model</sub></td>
+<td><a href="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p4"><img src="docs/assets/img/cards/ops-hitl.jpg" alt="POS dashboard and playbook findings"></a><br><sub><b>04</b> · POS analytics, playbook findings, approval gate</sub></td>
+<td><a href="https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p5"><img src="docs/assets/img/cards/secure-journal.jpg" alt="Firestore rules simulator"></a><br><sub><b>05</b> · Firestore rules simulator and threat model</sub></td>
 </tr>
 </table>
 

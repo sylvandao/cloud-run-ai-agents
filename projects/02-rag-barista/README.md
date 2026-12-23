@@ -1,6 +1,6 @@
 # 02 · RAG AI Barista: ADK + Streamlit + Cloud Run
 
-**English** · [Tiếng Việt](README.vi.md) · [Try the retrieval demo](https://sylvandao.github.io/cloud-run-ai-agents/#p2)
+**English** · [Tiếng Việt](README.vi.md) · [Try the retrieval demo](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p2)
 
 This is an AI barista that recommends drinks and pastries **only from the real menu**. It uses Retrieval-Augmented Generation (RAG).
 The agent never sees the whole world: it calls a retrieval tool and must ground its answer in what comes back.
@@ -25,7 +25,7 @@ flowchart LR
 | Error strings include the raw exception | Only the exception type is returned | Avoids leaking internals |
 | `st.markdown(..., unsafe_allow_html=True)` near model output | HTML is allowed only for the static header; model text is escaped | Prevents XSS from LLM output |
 
-The same scoring logic is ported to JavaScript for the [GitHub Pages demo](https://sylvandao.github.io/cloud-run-ai-agents/#p2), so you can watch retrieval and allergen filtering happen in the browser.
+The same scoring logic is ported to JavaScript for the [GitHub Pages demo](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p2), so you can watch retrieval and allergen filtering happen in the browser.
 
 ## Run locally (free)
 

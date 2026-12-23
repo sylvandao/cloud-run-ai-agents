@@ -1,6 +1,6 @@
 # 04 · Personal Ops Assistant: Cloud Run Sandbox + Google Sheets + Human-in-the-Loop
 
-**English** · [Tiếng Việt](README.vi.md) · [Open the interactive dashboard](https://sylvandao.github.io/cloud-run-ai-agents/#p4)
+**English** · [Tiếng Việt](README.vi.md) · [Open the interactive dashboard](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p4)
 
 A coffee shop in a college town is preparing for graduation weekend. The ADK agent:
 

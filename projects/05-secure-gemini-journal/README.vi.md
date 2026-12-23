@@ -1,6 +1,6 @@
 # 05 · Nhật ký Gemini cá nhân bảo mật: Custom Instructions trên AI Studio + Firebase + Cloud Run
 
-[English](README.md) · **Tiếng Việt** · [Thử trình mô phỏng Firestore rules](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi#p5)
+[English](README.md) · **Tiếng Việt** · [Thử trình mô phỏng Firestore rules](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi#p5)
 
 **Mã nguồn đầy đủ:** [sylvandao/gemini-reflections-journal](https://github.com/sylvandao/gemini-reflections-journal) (ứng dụng Next.js, *BetterHuman*)
 

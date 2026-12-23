@@ -1,6 +1,6 @@
 # AI Agent trên Google Cloud: 5 dự án hướng tới production
 
-[English](README.md) · **Tiếng Việt** · **[▶ Trang trình diễn tương tác](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi)**
+[English](README.md) · **Tiếng Việt** · **[▶ Trang trình diễn tương tác](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi)**
 
 [![CI](https://github.com/sylvandao/cloud-run-ai-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/sylvandao/cloud-run-ai-agents/actions/workflows/ci.yml)
 
@@ -11,7 +11,7 @@ Mỗi dự án đi xa hơn hướng dẫn gốc theo những cách mà một đ�
 - **Kiểm thử tất định.** 33 test offline chạy trên CI **không cần API key**. Các mô hình giả có kịch bản điều khiển `Runner` thật của ADK.
 - **Dễ hiểu.** Mỗi dự án có một demo tương tác trên GitHub Pages (lưu trữ miễn phí). Demo chạy trên trình duyệt với dữ liệu thật, và logic trên trình duyệt được đối chiếu với Python ở mỗi lần push.
 
-[![Xem trước](docs/assets/img/cards/showcase.jpg)](https://sylvandao.github.io/cloud-run-ai-agents/?lang=vi)
+[![Xem trước](docs/assets/img/cards/showcase.jpg)](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/?lang=vi)
 
 ## Các dự án
 

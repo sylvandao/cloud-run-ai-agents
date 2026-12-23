@@ -1,6 +1,6 @@
 # 03 · Data Agent: Gemini + BigQuery MCP Server + Cloud Run
 
-**English** · [Tiếng Việt](README.vi.md) · [See the station map & agent trace](https://sylvandao.github.io/cloud-run-ai-agents/#p3)
+**English** · [Tiếng Việt](README.vi.md) · [See the station map & agent trace](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p3)
 
 The business question: *"We have budget for 3 coffee trucks. Which Citi Bike stations should we park them at?"*
 

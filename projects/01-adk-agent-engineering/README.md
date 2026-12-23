@@ -1,6 +1,6 @@
 # 01 · Engineering AI Agents with Google ADK
 
-**English** · [Tiếng Việt](README.vi.md) · [Live walkthrough](https://sylvandao.github.io/cloud-run-ai-agents/#p1)
+**English** · [Tiếng Việt](README.vi.md) · [Live walkthrough](https://sylvandao.github.io/portfolio/cloud-run-ai-agents/#p1)
 
 The lab scenario: I'm an agent engineer at *Cymbal Travel* and need to repair three broken agent prototypes.
 Each fix shows a core pattern in the Agent Development Kit (ADK).
